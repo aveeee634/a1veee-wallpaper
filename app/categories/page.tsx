@@ -1,0 +1,2 @@
+import Link from "next/link"; import {categories} from "../../lib/data";
+export default function Categories(){return <main className="mx-auto max-w-6xl px-5 py-14"><h1 className="text-4xl font-black">Categories</h1><div className="mt-8 grid gap-4 sm:grid-cols-2 md:grid-cols-4">{categories.map(c=><Link key={c} href={"/categories/"+c.toLowerCase()} className="rounded-3xl border border-white/10 bg-white/[.04] p-8 text-xl font-bold">{c}<span className="mt-8 block text-sm font-normal text-white/40">Explore wallpapers →</span></Link>)}</div></main>}

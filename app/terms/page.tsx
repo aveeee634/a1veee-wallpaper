@@ -1,0 +1,1 @@
+export default function Terms(){return <main className="mx-auto max-w-3xl px-5 py-14"><h1 className="text-4xl font-black">Terms of Use</h1><p className="mt-6 leading-8 text-white/60">Replace this starter text with terms covering permitted use, downloads, intellectual property, links, warranties, limitations and contact information.</p></main>}

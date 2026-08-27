@@ -1,0 +1,2 @@
+import WallpaperCard from "../../components/WallpaperCard"; import {wallpapers} from "../../lib/data";
+export default function Wallpapers(){return <main className="mx-auto max-w-6xl px-5 py-14"><p className="text-white/40">A1VEEE Wallpaper</p><h1 className="mt-2 text-4xl font-black">Latest Wallpapers</h1><p className="mt-3 max-w-2xl text-white/50">Browse the latest wallpaper packs and find your next phone background.</p><div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3">{wallpapers.map(x=><WallpaperCard key={x.id} item={x}/>)}</div></main>}
